@@ -52,6 +52,7 @@ section.
 | `Lxqt`          | ![Lxqt](./thumbnails/lxqt.png)                   |
 | `MacOs`         | ![MacOs](./thumbnails/mac-os.png)                |
 | `Mate`          | ![Mate](./thumbnails/mate.png)                   |
+| `Niri`          | ![Niri](./thumbnails/niri.png)                   |
 | `Old`           | ![Old](./thumbnails/old.png)                     |
 | `Pantheon`      | ![Pantheon](./thumbnails/pantheon.png)           |
 | `Razor`         | ![Razor](./thumbnails/razor.png)                 |

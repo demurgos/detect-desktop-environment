@@ -89,6 +89,10 @@ pub enum DesktopEnvironment {
   ///
   /// - <https://mate-desktop.org/>
   Mate,
+  /// Niri scrollable-tiling wayland compositor
+  ///
+  /// - <https://github.com/niri-wm/niri>
+  Niri,
   /// Legacy menu systems
   ///
   /// Listed in [Freedesktop Desktop Environments](https://specifications.freedesktop.org/menu-spec/latest/apb.html).
@@ -274,6 +278,7 @@ impl DesktopEnvironment {
     match name {
       "ENLIGHTENMENT" => Some(DesktopEnvironment::Enlightenment),
       "Hyprland" => Some(DesktopEnvironment::Hyprland),
+      "niri" => Some(DesktopEnvironment::Niri),
       "SWAY" | "sway" => Some(DesktopEnvironment::Sway),
       "X-Cinnamon" => Some(DesktopEnvironment::Cinnamon),
       _ => None,
@@ -339,6 +344,7 @@ impl fmt::Display for DesktopEnvironment {
       Self::Lxqt => write!(f, "LXQt"),
       Self::MacOs => write!(f, "macOS"),
       Self::Mate => write!(f, "MATE"),
+      Self::Niri => write!(f, "niri"),
       Self::Old => write!(f, "Old"),
       Self::Pantheon => write!(f, "Pantheon"),
       Self::Razor => write!(f, "Razor"),
@@ -422,6 +428,10 @@ mod tests {
     assert_eq!(
       DesktopEnvironment::from_xdg_current_desktop("COSMIC"),
       Some(DesktopEnvironment::CosmicEpoch)
+    );
+    assert_eq!(
+      DesktopEnvironment::from_xdg_current_desktop("niri"),
+      Some(DesktopEnvironment::Niri)
     );
 
     // Colon splitting
